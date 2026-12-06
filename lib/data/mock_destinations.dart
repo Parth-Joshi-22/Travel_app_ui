@@ -1,0 +1,152 @@
+import 'package:material_ui/material_ui.dart';
+import '../models/destination.dart';
+
+const List<Destination> mockDestinations = [
+  Destination(
+    id: 'kyoto',
+    name: 'Kyoto',
+    country: 'Japan',
+    tagline: 'Cedar shrines, lantern alleys & matcha mornings',
+    description:
+        'Slow down in Japan’s former imperial capital. Wander through bamboo groves at dawn, sip stone-ground matcha in wooden machiya townhouses, and watch dusk settle over Higashiyama’s stone-paved lanes.',
+    category: TripCategory.culture,
+    rating: 4.9,
+    reviewsCount: 418,
+    priceUsd: 1680,
+    days: 6,
+    bestSeason: 'Oct – Nov',
+    avgTempC: 17,
+    imageUrl:
+        'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1000&q=80',
+    gradient: [Color(0xFF1E3A5F), Color(0xFFD96B43)],
+    isFeatured: true,
+    highlights: [
+      'Sunrise walk through Arashiyama bamboo grove',
+      'Traditional kaiseki dinner in Gion',
+      'Matcha ceremony in a wooden machiya',
+      'Day trip to Nara’s ancient temples',
+    ],
+  ),
+  Destination(
+    id: 'amalfi',
+    name: 'Amalfi Coast',
+    country: 'Italy',
+    tagline: 'Cliffside lemon groves & cobalt sea coves',
+    description:
+        'Follow winding coastal roads perched high above turquoise water. Spend afternoons swimming off wooden boats near Capri and evenings dining on handmade pasta overlooking Positano.',
+    category: TripCategory.coastal,
+    rating: 4.8,
+    reviewsCount: 312,
+    priceUsd: 2150,
+    days: 5,
+    bestSeason: 'May – Sep',
+    avgTempC: 24,
+    imageUrl:
+        'https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?auto=format&fit=crop&w=1000&q=80',
+    gradient: [Color(0xFF0E7490), Color(0xFFF59E0B)],
+    isFeatured: true,
+    highlights: [
+      'Private wooden boat cruise to Capri',
+      'Path of the Gods cliffside walk',
+      'Ravello villa gardens & terrace lunch',
+      'Local lemon orchard tasting',
+    ],
+  ),
+  Destination(
+    id: 'queenstown',
+    name: 'Queenstown',
+    country: 'New Zealand',
+    tagline: 'Glacial lakes, alpine ridges & crisp skies',
+    description:
+        'Framed by the jagged Remarkables and the deep blue of Lake Wakatipu, Queenstown pairs high-altitude adventure with quiet lakeside vineyards and stargazing.',
+    category: TripCategory.mountain,
+    rating: 4.9,
+    reviewsCount: 274,
+    priceUsd: 1940,
+    days: 7,
+    bestSeason: 'Dec – Mar',
+    avgTempC: 15,
+    imageUrl:
+        'https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=1000&q=80',
+    gradient: [Color(0xFF134E4A), Color(0xFF38BDF8)],
+    isFeatured: true,
+    highlights: [
+      'Scenic flight over Milford Sound',
+      'Routeburn Track alpine day hike',
+      'Gibbston Valley vineyard tasting',
+      'Stargazing from Coronet Peak',
+    ],
+  ),
+  Destination(
+    id: 'reykjavik',
+    name: 'Reykjavik & South',
+    country: 'Iceland',
+    tagline: 'Black sand beaches & geothermal lagoons',
+    description:
+        'Base yourself in colorful Reykjavik before venturing across volcanic plains, thundering waterfalls, and steaming natural hot springs under the northern lights.',
+    category: TripCategory.mountain,
+    rating: 4.8,
+    reviewsCount: 195,
+    priceUsd: 2290,
+    days: 5,
+    bestSeason: 'Sep – Mar',
+    avgTempC: 4,
+    imageUrl:
+        'https://images.unsplash.com/photo-1504829857797-ddff29c27927?auto=format&fit=crop&w=1000&q=80',
+    gradient: [Color(0xFF1E293B), Color(0xFF2DD4BF)],
+    highlights: [
+      'Geothermal oceanfront lagoon soak',
+      'Reynisfjara black basalt coastline',
+      'Guided glacier walk on Sólheimajökull',
+      'Northern lights dark-sky evening',
+    ],
+  ),
+  Destination(
+    id: 'oaxaca',
+    name: 'Oaxaca',
+    country: 'Mexico',
+    tagline: 'Heirloom corn, smoky mezcal & courtyards',
+    description:
+        'A vibrant haven for food lovers and craftspeople. Explore bustling open-air markets, rooftop mole tastings, and Zapotec ruins bathed in golden Sierra Madre light.',
+    category: TripCategory.culinary,
+    rating: 4.9,
+    reviewsCount: 230,
+    priceUsd: 1320,
+    days: 5,
+    bestSeason: 'Oct – Apr',
+    avgTempC: 23,
+    imageUrl:
+        'https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=1000&q=80',
+    gradient: [Color(0xFF9A3412), Color(0xFFFBBF24)],
+    highlights: [
+      'Hands-on mole negro cooking class',
+      'Artisanal palenque mezcal tasting',
+      'Monte Albán sunrise tour',
+      'Hierve el Agua mineral cliff pools',
+    ],
+  ),
+  Destination(
+    id: 'santorini',
+    name: 'Santorini',
+    country: 'Greece',
+    tagline: 'Whitewashed caldera terraces & Aegean sunsets',
+    description:
+        'Perched on the rim of a submerged volcano, Santorini invites unhurried mornings with Greek coffee, cliffside walks from Fira to Oia, and sunset sails across the caldera.',
+    category: TripCategory.coastal,
+    rating: 4.7,
+    reviewsCount: 389,
+    priceUsd: 1890,
+    days: 4,
+    bestSeason: 'May – Oct',
+    avgTempC: 25,
+    imageUrl:
+        'https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=1000&q=80',
+    gradient: [Color(0xFF1D4ED8), Color(0xFF93C5FD)],
+    highlights: [
+      'Caldera rim trail from Fira to Oia',
+      'Catamaran sunset sail across the bay',
+      'Volcanic Assyrtiko wine tasting',
+      'Akrotiri coastal ruins visit',
+    ],
+  ),
+];
